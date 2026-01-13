@@ -5,8 +5,8 @@ It Scans the resume content,Identifies job-specific keywords and skills,Compares
 
 KEY FEATURES
 
-Job-specific keyword matching
-Skill gap identification
-Resume improvement suggestions
-ATS-friendly analysis
+Job-specific keyword matching,
+Skill gap identification,
+Resume improvement suggestions,
+ATS-friendly analysis and 
 Time-saving and accurate
